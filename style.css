@@ -1,0 +1,70 @@
+.eb-garamond {
+  font-family: "EB Garamond", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+  /* max-width: 1170px; */
+  max-width: 65%;
+  padding: 50px 0;
+  /* background-color: aquamarine; */
+}
+ul {
+  display: flex;
+  gap: 30px;
+}
+nav > div {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+nav > div h2 {
+  font-size: 2.28rem;
+  font-weight: 800;
+}
+.btn {
+  font-size: 1rem;
+  font-weight: 600;
+  background-color: #b68c5a;
+  padding: 18px 30px;
+  border-radius: 8px;
+  color: white;
+}
+.banner {
+  max-width: 65%;
+  height: 550px;
+  /* background-color: antiquewhite; */
+  margin: 0 auto;
+  background-image: url(images/banner.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  text-align: center;
+  padding: 104px 240px;
+  border-radius: 10px;
+}
+
+.text h1 {
+  font-size: 4rem;
+  font-weight: 800;
+  color: white;
+  margin-bottom: 23px;
+}
+.text p {
+  color: #e7e7e7;
+  margin-bottom: 32px;
+}
+.search {
+  display: flex;
+  gap: 24px;
+}
+#src-box {
+  width: 500px;
+  height: 64px;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: #e7e7e7;
+}
